@@ -76,6 +76,14 @@ export default async function KizukuPage() {
           {entries.length === 0 ? (
             <div className="text-center py-16 text-gray-400">
               <p>体験プログラムは準備中です</p>
+              <a
+                href="https://lin.ee/tdQXIrL"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-6 bg-[#06C755] hover:opacity-90 text-white font-bold px-8 py-3 rounded-full transition-opacity"
+              >
+                体験の案内をLINEで受け取る
+              </a>
             </div>
           ) : (
             <div className="space-y-5">

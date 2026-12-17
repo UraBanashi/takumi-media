@@ -36,8 +36,15 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-white/10 pt-6 text-center text-xs">
-          © {new Date().getFullYear()} 匠 All rights reserved.
+        <div className="border-t border-white/10 pt-6 text-center text-xs space-y-3">
+          <p className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <span>
+              運営：
+              <a href="https://urabanashi.co.jp/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-takumi-gold transition-colors">UraBanashi株式会社</a>
+            </span>
+            <a href="https://community.urabanashi.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-takumi-gold transition-colors">建設業コミュニティ ウラバナシ</a>
+          </p>
+          <p>© {new Date().getFullYear()} 匠 All rights reserved.</p>
         </div>
       </div>
     </footer>
